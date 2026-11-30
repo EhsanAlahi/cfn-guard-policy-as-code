@@ -4,17 +4,17 @@ Policy-as-code that **blocks non-compliant CloudFormation deployments before any
 
 This is a public, sanitized rebuild of a production system I designed and shipped (Dec 2025 – Apr 2026). In production it automated **250+ InfoSec audit controls** after a review of **322 requirements** with InfoSec. They became **282 Guard rules in 25 rule packs** covering **92 AWS resource types** across DEV, QA and PROD, mapped to **NIST CSF** and the **CSA Cloud Controls Matrix**. This repo keeps the same architecture and pipeline with a representative subset of rules. It contains no organization names, account IDs or internal rules.
 
-![Solution design brief](docs/images/design-brief.jpg)
+![Solution design brief](docs/images/design-brief.png)
 
 ## Requirements analysis
 
-![Requirements by framework, triage outcome and rule-pack coverage](docs/images/requirements-analysis.jpg)
+![Requirements by framework, triage outcome and rule-pack coverage](docs/images/requirements-analysis.png)
 
 The 322 requirements were triaged with InfoSec into three groups. Controls that can be enforced at deploy time became Guard rules. Organization-level controls became SCPs and account baselines. Operational controls were assigned to their owning teams.
 
 ## Architecture
 
-![Logical architecture and end-to-end control flow](docs/images/solution-architecture.jpg)
+![Logical architecture and end-to-end control flow](docs/images/solution-architecture.png)
 
 The system has three planes:
 
@@ -33,7 +33,7 @@ The system has three planes:
 
 ## CI/CD and blocking flow
 
-![Control-plane pipeline and blocking flow](docs/images/ci-cd-flow.jpg)
+![Control-plane pipeline and blocking flow](docs/images/ci-cd-flow.png)
 
 | Branch | Environment | Hook stack |
 | --- | --- | --- |
